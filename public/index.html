@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevPulse - Технический дайджест</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#1f1f1f">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>DevPulse</h1>
+    <span id="net-status" class="badge" role="status">Вы онлайн</span>
+  </header>
+  <main>
+    <p id="sw-status" class="meta">Service Worker: проверка...</p>
+    <div class="toolbar">
+      <button type="button" id="refresh">Обновить данные</button>
+      <button type="button" id="install" hidden>Установить приложение</button>
+    </div>
+
+    <section>
+      <h2>Новости</h2>
+      <p id="news-time" class="meta"></p>
+      <div id="news"></div>
+    </section>
+
+    <section>
+      <h2>Шпаргалки</h2>
+      <p id="tips-time" class="meta"></p>
+      <div id="tips"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

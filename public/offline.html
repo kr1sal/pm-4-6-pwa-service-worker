@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Нет соединения - DevPulse</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font: 16px/1.5 system-ui, sans-serif; color: #1f1f1f; background: #fafafa; }
+    .box { max-width: 420px; padding: 32px; text-align: center; background: #fff; border: 1px solid #ddd; border-radius: 12px; }
+    h1 { margin: 0 0 8px; font-size: 22px; }
+    p { color: #555; }
+    button { cursor: pointer; font: inherit; padding: 8px 20px; border: 0; border-radius: 6px; color: #fff; background: #1f1f1f; }
+    a { display: inline-block; margin-top: 16px; color: #2563eb; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Вы офлайн</h1>
+    <p>Этой страницы нет в кэше, а подключиться к серверу не удалось. Проверьте соединение и попробуйте снова.</p>
+    <button type="button" id="retry">Попробовать снова</button>
+    <br>
+    <a href="/">На главную</a>
+  </div>
+  <script>
+    document.getElementById('retry').addEventListener('click', function () { location.reload(); });
+  </script>
+</body>
+</html>
